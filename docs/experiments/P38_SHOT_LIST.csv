@@ -1,0 +1,33 @@
+Shot,Action,Camera,Start,Last inclusive,Frames,In TC,Out TC exclusive,Seconds,File
+1,Drive into range,front,0,24,25,00:00:00:00,00:00:01:01,1.041667,Shots/01_front_000-024.mp4
+2,Catch and redirect,angle,25,80,56,00:00:01:01,00:00:03:09,2.333333,Shots/02_angle_025-080.mp4
+3,Drunken dodge and escape,front,81,129,49,00:00:03:09,00:00:05:10,2.041667,Shots/03_front_081-129.mp4
+4,Rush and vault,angle,130,154,25,00:00:05:10,00:00:06:11,1.041667,Shots/04_angle_130-154.mp4
+5,Hat theft,detail,155,166,12,00:00:06:11,00:00:06:23,0.5,Shots/05_detail_155-166.mp4
+6,Landing and stumble,front,167,189,23,00:00:06:23,00:00:07:22,0.958333,Shots/06_front_167-189.mp4
+7,Santa checks his head,santa,190,215,26,00:00:07:22,00:00:09:00,1.083333,Shots/07_santa_190-215.mp4
+8,Borrowed hat,front,216,225,10,00:00:09:00,00:00:09:10,0.416667,Shots/08_front_216-225.mp4
+9,Tilt and grin,jubz,226,245,20,00:00:09:10,00:00:10:06,0.833333,Shots/09_jubz_226-245.mp4
+10,Disbelief to anger,anger,246,265,20,00:00:10:06,00:00:11:02,0.833333,Shots/10_anger_246-265.mp4
+11,Clench and advance,front,266,284,19,00:00:11:02,00:00:11:21,0.791667,Shots/11_front_266-284.mp4
+12,Cheeky grin,smirk,285,296,12,00:00:11:21,00:00:12:09,0.5,Shots/12_smirk_285-296.mp4
+13,Return to guard,front,297,305,9,00:00:12:09,00:00:12:18,0.375,Shots/13_front_297-305.mp4
+14,Come on,beckon,306,325,20,00:00:12:18,00:00:13:14,0.833333,Shots/14_beckon_306-325.mp4
+15,Losing patience,anger,326,334,9,00:00:13:14,00:00:13:23,0.375,Shots/15_anger_326-334.mp4
+16,Charge,front,335,352,18,00:00:13:23,00:00:14:17,0.75,Shots/16_front_335-352.mp4
+17,Last-second dodge,pass,353,374,22,00:00:14:17,00:00:15:15,0.916667,Shots/17_pass_353-374.mp4
+18,"Turn, hook and inverted kicks",front,375,483,109,00:00:15:15,00:00:20:04,4.541667,Shots/18_front_375-483.mp4
+19,Kick blocks,blocks,484,506,23,00:00:20:04,00:00:21:03,0.958333,Shots/19_blocks_484-506.mp4
+20,Panic,panic,507,513,7,00:00:21:03,00:00:21:10,0.291667,Shots/20_panic_507-513.mp4
+21,Spring to counter,front,514,521,8,00:00:21:10,00:00:21:18,0.333333,Shots/21_front_514-521.mp4
+22,Belly punch,impact,522,529,8,00:00:21:18,00:00:22:02,0.333333,Shots/22_impact_522-529.mp4
+23,Late block,hands,530,542,13,00:00:22:02,00:00:22:15,0.541667,Shots/23_hands_530-542.mp4
+24,Double over,front,543,547,5,00:00:22:15,00:00:22:20,0.208333,Shots/24_front_543-547.mp4
+25,Look up,glare,548,559,12,00:00:22:20,00:00:23:08,0.5,Shots/25_glare_548-559.mp4
+26,Grin,wink,560,569,10,00:00:23:08,00:00:23:18,0.416667,Shots/26_wink_560-569.mp4
+27,Fury,glare,570,583,14,00:00:23:18,00:00:24:08,0.583333,Shots/27_glare_570-583.mp4
+28,Strike back,front,584,597,14,00:00:24:08,00:00:24:22,0.583333,Shots/28_front_584-597.mp4
+29,Shoulder impact,shoulder,598,604,7,00:00:24:22,00:00:25:05,0.291667,Shots/29_shoulder_598-604.mp4
+30,Accidental spin,front,605,608,4,00:00:25:05,00:00:25:09,0.166667,Shots/30_front_605-608.mp4
+31,Backfist,backfist,609,616,8,00:00:25:09,00:00:25:17,0.333333,Shots/31_backfist_609-616.mp4
+32,Stagger and grin,front,617,663,47,00:00:25:17,00:00:27:16,1.958333,Shots/32_front_617-663.mp4

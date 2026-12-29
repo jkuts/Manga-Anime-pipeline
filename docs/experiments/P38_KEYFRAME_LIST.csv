@@ -1,0 +1,43 @@
+Shot,Frame,Camera,Action,Timecode,Image
+18,375,front,Overrun,00:00:15:15,Art/S18_F375.png
+18,392,front,Look back,00:00:16:08,Art/S18_F392.png
+18,406,front,Plant and load,00:00:16:22,Art/S18_F406.png
+18,409,front,Shift weight,00:00:17:01,Art/S18_F409.png
+18,416,front,High kick,00:00:17:08,Art/S18_F416.png
+18,425,front,Body kick,00:00:17:17,Art/S18_F425.png
+18,438,front,First catch,00:00:18:06,Art/S18_F438.png
+18,441,front,Wrist lift,00:00:18:09,Art/S18_F441.png
+18,448,front,Low parry,00:00:18:16,Art/S18_F448.png
+18,452,front,High cover,00:00:18:20,Art/S18_F452.png
+18,459,front,Load hook,00:00:19:03,Art/S18_F459.png
+18,465,front,Wild hook,00:00:19:09,Art/S18_F465.png
+18,469,front,Hook clears,00:00:19:13,Art/S18_F469.png
+18,473,front,Knees bend,00:00:19:17,Art/S18_F473.png
+18,476,front,Deep arch,00:00:19:20,Art/S18_F476.png
+18,478,front,Reach for snow,00:00:19:22,Art/S18_F478.png
+18,480,front,Palm plant,00:00:20:00,Art/S18_F480.png
+18,483,front,Kick up,00:00:20:03,Art/S18_F483.png
+19,484,blocks,Brace,00:00:20:04,Art/S19_F484.png
+19,486,blocks,First block,00:00:20:06,Art/S19_F486.png
+19,488,blocks,Recoil,00:00:20:08,Art/S19_F488.png
+19,492,blocks,Leg switch,00:00:20:12,Art/S19_F492.png
+19,494,blocks,Second block,00:00:20:14,Art/S19_F494.png
+19,496,blocks,Arm snaps back,00:00:20:16,Art/S19_F496.png
+19,497,blocks,Switch again,00:00:20:17,Art/S19_F497.png
+19,499,blocks,Third block,00:00:20:19,Art/S19_F499.png
+19,503,blocks,Guard opens,00:00:20:23,Art/S19_F503.png
+19,506,blocks,Arms wide,00:00:21:02,Art/S19_F506.png
+20,507,panic,Realization,00:00:21:03,Art/S20_F507.png
+20,510,panic,Panic,00:00:21:06,Art/S20_F510.png
+20,513,panic,Open target,00:00:21:09,Art/S20_F513.png
+21,514,front,Spring,00:00:21:10,Art/S21_F514.png
+21,518,front,Hips lead,00:00:21:14,Art/S21_F518.png
+21,519,front,Uncoil,00:00:21:15,Art/S21_F519.png
+21,521,front,Fist loads,00:00:21:17,Art/S21_F521.png
+22,522,impact,Drive forward,00:00:21:18,Art/S22_F522.png
+22,525,impact,Belly contact,00:00:21:21,Art/S22_F525.png
+22,527,impact,Follow through,00:00:21:23,Art/S22_F527.png
+22,529,impact,Late block,00:00:22:01,Art/S22_F529.png
+23,530,hands,Hands rise,00:00:22:02,Art/S23_F530.png
+23,536,hands,Disbelief,00:00:22:08,Art/S23_F536.png
+23,542,hands,Fold in,00:00:22:14,Art/S23_F542.png

@@ -1,0 +1,2717 @@
+{
+ "package": "SantaMkm-Higgsfield-Production",
+ "structural_master": "13_rough_cut/rough_cut_2.mp4",
+ "included": [
+  {
+   "file": "01_screenplay/DIALOGUE.md",
+   "asset_id": "",
+   "type": "dialogue list",
+   "status": "production document",
+   "use": "words, times and files",
+   "note": "",
+   "sha256": "5f274219d9602aba0b125baef1021d719d6a8d1d7f978ee7ca814d4031597bd8",
+   "bytes": 2221,
+   "canonical": true
+  },
+  {
+   "file": "01_screenplay/SCREENPLAY.md",
+   "asset_id": "",
+   "type": "screenplay",
+   "status": "production document",
+   "use": "story, action and dialogue in film order",
+   "note": "",
+   "sha256": "3698f9267c6a4da0bd07826679cb913c7b441d725a411c99ce112f782fa56bc1",
+   "bytes": 11510,
+   "canonical": true
+  },
+  {
+   "file": "02_shot_manifest/SHOTS.md",
+   "asset_id": "",
+   "type": "shot manifest",
+   "status": "production document",
+   "use": "the same 68 shots for reading",
+   "note": "",
+   "sha256": "1cd68a5a769131552b698a863d19d64da372f2d08c3277e8f566a13d52cd5137",
+   "bytes": 60170,
+   "canonical": true
+  },
+  {
+   "file": "02_shot_manifest/shots.csv",
+   "asset_id": "",
+   "type": "shot manifest",
+   "status": "production document",
+   "use": "the same 68 shots as a table",
+   "note": "",
+   "sha256": "730a12e43a604fc1078f2571210bd9eda4770846f4154297e283b429a8a98d3c",
+   "bytes": 46054,
+   "canonical": true
+  },
+  {
+   "file": "02_shot_manifest/shots.json",
+   "asset_id": "",
+   "type": "shot manifest",
+   "status": "production document",
+   "use": "for programs",
+   "note": "",
+   "sha256": "ed0f8fb4882f1289820fe9fcf4b366a8174b183e265e1e319cc5501b6e0089eb",
+   "bytes": 79941,
+   "canonical": true
+  },
+  {
+   "file": "03_characters/jubz/you_expressions_final.png",
+   "asset_id": "IN-you_expressions_final",
+   "type": "character sheet",
+   "status": "approved",
+   "use": "Jubz: six expressions",
+   "note": "",
+   "sha256": "9f52b0fda43ea3ad7896eca13042387495f1120073c023c21e90a02bb12e09a6",
+   "bytes": 5707725,
+   "canonical": true,
+   "size": "2666x1500"
+  },
+  {
+   "file": "03_characters/jubz/you_poses_final.png",
+   "asset_id": "IN-you_poses_final",
+   "type": "character sheet",
+   "status": "approved",
+   "use": "Jubz: poses",
+   "note": "",
+   "sha256": "51ddd543e32ba0f58cb7d6841e6f3ca7fdc3a07abaddd8917e06bb38d1c49b80",
+   "bytes": 4867966,
+   "canonical": true,
+   "size": "2666x1500"
+  },
+  {
+   "file": "03_characters/jubz/you_sheet_final.png",
+   "asset_id": "IN-you_sheet_final",
+   "type": "character sheet",
+   "status": "approved",
+   "use": "Jubz: body, costume, face",
+   "note": "",
+   "sha256": "b3fe77a231ff6e66db443a855a59ca0718fc48bd399dc667ce4bd6c2077a447a",
+   "bytes": 4916238,
+   "canonical": true,
+   "size": "2666x1500"
+  },
+  {
+   "file": "03_characters/santa/santa_expressions_final.png",
+   "asset_id": "IN-santa_expressions_final",
+   "type": "character sheet",
+   "status": "approved",
+   "use": "Santa: six expressions, one bareheaded",
+   "note": "",
+   "sha256": "a1200460aed09c2b1d8f6de94e2c7858952d8972d8b08af0eb32fffe92a3637e",
+   "bytes": 6241303,
+   "canonical": true,
+   "size": "2666x1500"
+  },
+  {
+   "file": "03_characters/santa/santa_sheet_final.png",
+   "asset_id": "IN-santa_sheet_final",
+   "type": "character sheet",
+   "status": "approved",
+   "use": "Santa: body, costume, face",
+   "note": "",
+   "sha256": "21db2c6d674cea3bfac456433f1ab982df59b1eb888e5457ad4fadf0eb719eb6",
+   "bytes": 5645783,
+   "canonical": true,
+   "size": "2666x1500"
+  },
+  {
+   "file": "04_environments/ENV-01.png",
+   "asset_id": "GEN-ENV-01-004-keyframe",
+   "type": "environment",
+   "status": "approved",
+   "use": "master rooftop with seating corner",
+   "note": "",
+   "sha256": "b3400e4b1b11641ae96a008fd4e5617084473348f5e62b59ec5b589432f664c7",
+   "bytes": 7095942,
+   "canonical": true,
+   "size": "1500x2666"
+  },
+  {
+   "file": "04_environments/ENV-02.png",
+   "asset_id": "GEN-ENV-02-002-keyframe",
+   "type": "environment",
+   "status": "approved",
+   "use": "rooftop layout",
+   "note": "",
+   "sha256": "3c745a95301e45cbb06eb6d318c212dcf230f637bb432f909f28340a6c47a403",
+   "bytes": 7243611,
+   "canonical": true,
+   "size": "1500x2666"
+  },
+  {
+   "file": "04_environments/ENV-03.png",
+   "asset_id": "GEN-ENV-03-003-keyframe",
+   "type": "environment",
+   "status": "approved",
+   "use": "open roof arena, intact",
+   "note": "",
+   "sha256": "64579d8d160eb08673c79f0441179071bb006bce2670bd81d928d6f151364c9a",
+   "bytes": 3804968,
+   "canonical": true,
+   "size": "1152x2048"
+  },
+  {
+   "file": "04_environments/ENV-04.png",
+   "asset_id": "GEN-ENV-04-004-keyframe",
+   "type": "environment",
+   "status": "approved",
+   "use": "reverse view to the seating corner",
+   "note": "",
+   "sha256": "0f988bd9b5169c6c8be90c0ba80ac1830d14e1d2e938b74c22c21562c2a95e45",
+   "bytes": 4491044,
+   "canonical": true,
+   "size": "1152x2048"
+  },
+  {
+   "file": "04_environments/ENV-05.png",
+   "asset_id": "GEN-ENV-05-003-keyframe",
+   "type": "environment",
+   "status": "approved",
+   "use": "DAMAGED roof arena, from the clash on",
+   "note": "",
+   "sha256": "035e7d62b92617c87fe63b3292b7f7849a3c00287c0a17561acfdb9fed39b253",
+   "bytes": 4133605,
+   "canonical": true,
+   "size": "1152x2048"
+  },
+  {
+   "file": "04_environments/ENV-06.png",
+   "asset_id": "GEN-ENV-06-003-keyframe",
+   "type": "environment",
+   "status": "approved",
+   "use": "seating corner for the reconciliation, never damaged",
+   "note": "",
+   "sha256": "64ebd6b4bbc6e4a09a4d8e679443d3147131cb279c4229820b6eea9be6da3d32",
+   "bytes": 4872647,
+   "canonical": true,
+   "size": "1152x2048"
+  },
+  {
+   "file": "04_environments/ENV-07.png",
+   "asset_id": "GEN-ENV-07-003-keyframe",
+   "type": "environment",
+   "status": "approved",
+   "use": "DAMAGED: parapet breach above the street",
+   "note": "",
+   "sha256": "d4601eea2d925235dd185f3250ef9aa245ca2d5a78b1b40138771f8b3f46eb7f",
+   "bytes": 4798526,
+   "canonical": true,
+   "size": "1152x2048"
+  },
+  {
+   "file": "04_environments/ENV-08.png",
+   "asset_id": "GEN-ENV-08-002-keyframe",
+   "type": "environment",
+   "status": "approved",
+   "use": "street before the last punch",
+   "note": "",
+   "sha256": "521591eae7563ae396041d3bfa515d3e81a6f17b9213b788e6a633222bee28a2",
+   "bytes": 4619836,
+   "canonical": true,
+   "size": "1152x2048"
+  },
+  {
+   "file": "04_environments/ENV-09.png",
+   "asset_id": "GEN-ENV-09-003-keyframe",
+   "type": "environment",
+   "status": "approved",
+   "use": "DAMAGED: street with crater, from the shockwave on",
+   "note": "",
+   "sha256": "e0b75b18d2f19255bdebff631f8a4b60387984aa6a2ac80eeb2087406304bd08",
+   "bytes": 4546478,
+   "canonical": true,
+   "size": "1152x2048"
+  },
+  {
+   "file": "04_environments/ENV-10.png",
+   "asset_id": "GEN-ENV-10-002-keyframe",
+   "type": "environment",
+   "status": "approved",
+   "use": "architecture sheet of the seating corner",
+   "note": "",
+   "sha256": "445d36640519a8a779d9bcfab9e96874fcb4f1b24539e5b1f983dd7409db01e1",
+   "bytes": 3679853,
+   "canonical": true,
+   "size": "2048x1152"
+  },
+  {
+   "file": "05_props_and_damage/PROP-01.png",
+   "asset_id": "GEN-PROP-01-002-keyframe",
+   "type": "prop",
+   "status": "approved",
+   "use": "console box, proportions only: the film always shows it corded",
+   "note": "",
+   "sha256": "3e3ff747768cfbdaf2f0f7c1dd1bb3e5515b0104716e53f3adf560a1253c1177",
+   "bytes": 1784699,
+   "canonical": true,
+   "size": "2048x1152"
+  },
+  {
+   "file": "05_props_and_damage/PROP-02.png",
+   "asset_id": "GEN-PROP-02-001-keyframe",
+   "type": "prop",
+   "status": "approved",
+   "use": "the box as filmed: plain white, two dark cords",
+   "note": "",
+   "sha256": "e91a54a65c7fc327ce3678e5e986add5f45ac4b57694dfc12d0da026ec2558b4",
+   "bytes": 2312232,
+   "canonical": true,
+   "size": "2048x1152"
+  },
+  {
+   "file": "05_props_and_damage/PROP-03.png",
+   "asset_id": "GEN-PROP-03-002-keyframe",
+   "type": "prop",
+   "status": "approved",
+   "use": "kettle, two brass bowls, red sack with beige rope",
+   "note": "",
+   "sha256": "d0bd765d87285789ea0959dfd2803502c4245c93e6ee4b2e2b9dcc772d82b561",
+   "bytes": 2600415,
+   "canonical": true,
+   "size": "2048x1152"
+  },
+  {
+   "file": "05_props_and_damage/battle_worn_PROVISIONAL/KF-28.png",
+   "asset_id": "GEN-KF-28-002-keyframe",
+   "type": "damage variant",
+   "status": "provisional",
+   "use": "battle-worn costumes, box and sack from the clash on",
+   "note": "Provisionally accepted only: final approval by the director is still open",
+   "sha256": "2a93067df2f9a87a8712b0a0d9f2fa5a28a023dfa6d79834605af05b8c57e398",
+   "bytes": 4408868,
+   "canonical": false,
+   "size": "1152x2048"
+  },
+  {
+   "file": "05_props_and_damage/battle_worn_PROVISIONAL/KF-28_character_damage.jpg",
+   "asset_id": "",
+   "type": "damage variant",
+   "status": "provisional",
+   "use": "annotated guide to KF-28: for people, not an image input",
+   "note": "",
+   "sha256": "49eb256de433b22d6468cbb08731f60bf4b5992cda1dd395d11573f00f0d8c24",
+   "bytes": 838563,
+   "canonical": false,
+   "size": "1840x2208"
+  },
+  {
+   "file": "05_props_and_damage/battle_worn_PROVISIONAL/KF-28_damage_map.jpg",
+   "asset_id": "",
+   "type": "damage variant",
+   "status": "provisional",
+   "use": "annotated guide to KF-28: for people, not an image input",
+   "note": "",
+   "sha256": "5fb70ec9a28bc4c301094e735343422590aa3480b68390180a9a2f67811f1bf0",
+   "bytes": 1395812,
+   "canonical": false,
+   "size": "2592x2300"
+  },
+  {
+   "file": "06_manga_storyboard/pages/P01.webp",
+   "asset_id": "MANGA-P01",
+   "type": "manga page",
+   "status": "storyboard",
+   "use": "story and composition; for people only, never an input to video generation",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "63eef56d3bf00a25dca242c059afe678e015fae81c991c1b41b271547f252539",
+   "bytes": 426596,
+   "canonical": true,
+   "size": "1024x1536"
+  },
+  {
+   "file": "06_manga_storyboard/pages/P02.webp",
+   "asset_id": "MANGA-P02",
+   "type": "manga page",
+   "status": "storyboard",
+   "use": "story and composition; for people only, never an input to video generation",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "91fea583ca5e8859aef7d1b5b5ec8f246a47392d98fb8097432ca56b232857ac",
+   "bytes": 558068,
+   "canonical": true,
+   "size": "1024x1536"
+  },
+  {
+   "file": "06_manga_storyboard/pages/P03.webp",
+   "asset_id": "MANGA-P03",
+   "type": "manga page",
+   "status": "storyboard",
+   "use": "story and composition; for people only, never an input to video generation",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "3655e9813fcb54c0635811687b495dc0faa537a5076e4055fb4437b1e3f0f1b0",
+   "bytes": 575930,
+   "canonical": true,
+   "size": "1024x1536"
+  },
+  {
+   "file": "06_manga_storyboard/pages/P04.webp",
+   "asset_id": "MANGA-P04",
+   "type": "manga page",
+   "status": "storyboard",
+   "use": "story and composition; for people only, never an input to video generation",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "3ee0fad1ef1f9064d0c8ca1217c09c1c5691c79b99fbc91ffb8a5474b46cae9b",
+   "bytes": 590334,
+   "canonical": true,
+   "size": "1024x1536"
+  },
+  {
+   "file": "06_manga_storyboard/pages/P05.webp",
+   "asset_id": "MANGA-P05",
+   "type": "manga page",
+   "status": "storyboard",
+   "use": "story and composition; for people only, never an input to video generation",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "89f1a7e4eac8e661fc9514689439b4a655360964474aeccf30e8bb66a8cd8b09",
+   "bytes": 647634,
+   "canonical": true,
+   "size": "1024x1536"
+  },
+  {
+   "file": "06_manga_storyboard/pages/P06.webp",
+   "asset_id": "MANGA-P06",
+   "type": "manga page",
+   "status": "storyboard",
+   "use": "story and composition; for people only, never an input to video generation",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "81c8c5bf126b593684b2e1661faa40b24213adebb656f803a38f2a59a80eebc7",
+   "bytes": 631852,
+   "canonical": true,
+   "size": "1024x1536"
+  },
+  {
+   "file": "06_manga_storyboard/pages/P07.webp",
+   "asset_id": "MANGA-P07",
+   "type": "manga page",
+   "status": "storyboard",
+   "use": "story and composition; for people only, never an input to video generation",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "5e382a43a3a49a46d12d150964b71007cab6d7a8b145cb5c0b5b89916defe086",
+   "bytes": 507416,
+   "canonical": true,
+   "size": "1199x1312"
+  },
+  {
+   "file": "06_manga_storyboard/pages/P08.webp",
+   "asset_id": "MANGA-P08",
+   "type": "manga page",
+   "status": "storyboard",
+   "use": "story and composition; for people only, never an input to video generation",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "856d63aa77159137f4faf1748c3276787e5158145d5c558b09489509a6189af1",
+   "bytes": 612792,
+   "canonical": true,
+   "size": "1024x1536"
+  },
+  {
+   "file": "06_manga_storyboard/pages/P09.webp",
+   "asset_id": "MANGA-P09",
+   "type": "manga page",
+   "status": "storyboard",
+   "use": "story and composition; for people only, never an input to video generation",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "e92e4e4ade78dce7959dbb5993eae7e2239a21d937071f311ec2e2e335e54875",
+   "bytes": 593792,
+   "canonical": true,
+   "size": "1024x1536"
+  },
+  {
+   "file": "06_manga_storyboard/pages/P10.webp",
+   "asset_id": "MANGA-P10",
+   "type": "manga page",
+   "status": "storyboard",
+   "use": "story and composition; for people only, never an input to video generation",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "30bb0185d8f3c10a4ced2d65cbc2ed84538abac3709ac1fd68ce5ce4bb00efa3",
+   "bytes": 451004,
+   "canonical": true,
+   "size": "1024x1536"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P01_01.png",
+   "asset_id": "MANGA-P01_01",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "b5b73cb4cfe493ac725f93e54c3b65d4e75be2a533dfdc991a8c7e07cf7b5f23",
+   "bytes": 620061,
+   "canonical": true,
+   "size": "850x476"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P01_02.png",
+   "asset_id": "MANGA-P01_02",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "6eba7aae21591141dc1cb93070119073fbb39c230defcbd4c0d7cf4e8fbb1304",
+   "bytes": 143759,
+   "canonical": true,
+   "size": "195x476"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P01_03.png",
+   "asset_id": "MANGA-P01_03",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "7663bb54a5f32b1e11fb52e7651a7aa0fc7044256e0d15977efddd97a0751676",
+   "bytes": 236709,
+   "canonical": true,
+   "size": "399x384"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P01_04.png",
+   "asset_id": "MANGA-P01_04",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "123fc6402c387efea6cc4c9aa9f3afe8e27dc6dee0b8a37fbe6d80a484d300e7",
+   "bytes": 421464,
+   "canonical": true,
+   "size": "696x415"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P01_05.png",
+   "asset_id": "MANGA-P01_05",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "51554eb5d6c58587872129ecc73bc12553f8ef2a1f15d7a661003c7b43437120",
+   "bytes": 583141,
+   "canonical": true,
+   "size": "1024x415"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P01_06.png",
+   "asset_id": "MANGA-P01_06",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "7b1d034cf9218430573d7fb83e135e10ed7331799ab7dff2000ac0fab3c275bc",
+   "bytes": 496438,
+   "canonical": true,
+   "size": "1024x338"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P02_01.png",
+   "asset_id": "MANGA-P02_01",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "b2282335192e03536cbdce180f70474163149a6211dda9d1a5bc2c6f4dcb342d",
+   "bytes": 755162,
+   "canonical": true,
+   "size": "1024x445"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P02_02.png",
+   "asset_id": "MANGA-P02_02",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "01aa53b9321d435eda3088a0435da36110e7ef1e9319a290291d2b448e166226",
+   "bytes": 246765,
+   "canonical": true,
+   "size": "430x277"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P02_03.png",
+   "asset_id": "MANGA-P02_03",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "475fb3a86dc18b5cd313358fbfeda8dd739548cca058229820316c2bc9197c77",
+   "bytes": 172347,
+   "canonical": true,
+   "size": "297x292"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P02_04.png",
+   "asset_id": "MANGA-P02_04",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "27aa261f71a3c1aaef12ad3d12ed3f95748c14544fc5d3c4e26725607c498e4c",
+   "bytes": 199698,
+   "canonical": true,
+   "size": "328x292"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P02_05.png",
+   "asset_id": "MANGA-P02_05",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "bfbe8d218013e55b4eb41b3a41eaefcaee8d27c04e31ac48aa4f7fd07eb507cc",
+   "bytes": 911753,
+   "canonical": true,
+   "size": "1024x446"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P02_06.png",
+   "asset_id": "MANGA-P02_06",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "c97219b4c2b7c97e0cff6df5ba1973a94251e148cd53e8b5753cb25e6259cd74",
+   "bytes": 536564,
+   "canonical": true,
+   "size": "532x461"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P02_07.png",
+   "asset_id": "MANGA-P02_07",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "77f4a926f8e198de814bca561bd54a25a0ad4c09ba9b8bc852afa0f159bb5fc6",
+   "bytes": 521376,
+   "canonical": true,
+   "size": "543x476"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P03_01.png",
+   "asset_id": "MANGA-P03_01",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "70a425a64d6c4e2f1da55aaf9819f1007dbfa693259f98a25804ebac8fb97ec9",
+   "bytes": 156477,
+   "canonical": true,
+   "size": "266x307"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P03_02.png",
+   "asset_id": "MANGA-P03_02",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "5f1355508d128c3ff1fe34c64f41dcbccc34d6d4e0a63b119abe4d11392eea6d",
+   "bytes": 288465,
+   "canonical": true,
+   "size": "542x307"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P03_03.png",
+   "asset_id": "MANGA-P03_03",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "2b578bb37d6b02decbb0beb8b88afc5ad82753bd89dfcf92765ce5245d5a2806",
+   "bytes": 141683,
+   "canonical": true,
+   "size": "246x307"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P03_04.png",
+   "asset_id": "MANGA-P03_04",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "6319ae8e2da4e7d67c6adc46e9482e3640dee1ba9018502015d53c93b753f489",
+   "bytes": 927960,
+   "canonical": true,
+   "size": "1024x446"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P03_05.png",
+   "asset_id": "MANGA-P03_05",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "d79fdc6184e4283f49b57118479671248a11598d7ae9df4facccf87754732b57",
+   "bytes": 343659,
+   "canonical": true,
+   "size": "553x307"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P03_06.png",
+   "asset_id": "MANGA-P03_06",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "5287fd464cf3df5fee76692c5110940fe83ca182b78f6a1dd960ac0de9283827",
+   "bytes": 327488,
+   "canonical": true,
+   "size": "522x307"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P03_07.png",
+   "asset_id": "MANGA-P03_07",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "0089fcbef5cb5348a8f3e8b470a5e8580b519763adbc812f2ee0f9d3b2c596f4",
+   "bytes": 1118189,
+   "canonical": true,
+   "size": "1024x568"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P04_01.png",
+   "asset_id": "MANGA-P04_01",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "1902a7229ded65cd3e40b61057580db31de336a38d27152de6cad69309261053",
+   "bytes": 922293,
+   "canonical": true,
+   "size": "1024x445"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P04_02.png",
+   "asset_id": "MANGA-P04_02",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "1174ddb598f26e0f2f01440a2ff854fa6837e9fe704165991489dd7d650a807a",
+   "bytes": 162679,
+   "canonical": true,
+   "size": "502x184"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P04_03.png",
+   "asset_id": "MANGA-P04_03",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "1062228a78faabc809eabd69d278ac5926f3eaa336c2fd9b921bd91e58adec3a",
+   "bytes": 213330,
+   "canonical": true,
+   "size": "563x184"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P04_04.png",
+   "asset_id": "MANGA-P04_04",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "cecf2c03dc20481ada6b2ba25c2bcf41b43fd852769b07d2e0c4b074867d6b6e",
+   "bytes": 625110,
+   "canonical": true,
+   "size": "1024x323"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P04_05.png",
+   "asset_id": "MANGA-P04_05",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "c1cd20ad4cd1ebb3cea9bb7c3732de590db6713905cf4a95e4ba74c708523358",
+   "bytes": 683809,
+   "canonical": true,
+   "size": "1024x354"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P04_06.png",
+   "asset_id": "MANGA-P04_06",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "e9fd37d99f504feba82e3badd94178bceaba93beb2e0ec08c2dc3aaed8de49b2",
+   "bytes": 230656,
+   "canonical": true,
+   "size": "389x307"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P04_07.png",
+   "asset_id": "MANGA-P04_07",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "f4511974e2d1df6f879673dd15dc4d60bec7c85c209b6953ce39099ca3927174",
+   "bytes": 432313,
+   "canonical": true,
+   "size": "696x307"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P05_01.png",
+   "asset_id": "MANGA-P05_01",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "33fb8a5d92d02ee06aad499c409e5886d99d6c1c088c6c727d504fc36d6ecf00",
+   "bytes": 205843,
+   "canonical": true,
+   "size": "328x292"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P05_02.png",
+   "asset_id": "MANGA-P05_02",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "f2849ddb2de4787b21621f5e636790aa5e15a5d81a4147e052653ae478abec11",
+   "bytes": 338857,
+   "canonical": true,
+   "size": "502x292"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P05_03.png",
+   "asset_id": "MANGA-P05_03",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "40c0553f33aac11e3f8b8732220a968dcd6a5686d62c0ce5aaf47cc5037c27b1",
+   "bytes": 184803,
+   "canonical": true,
+   "size": "307x292"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P05_04.png",
+   "asset_id": "MANGA-P05_04",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "21372926139c01e318df3c78c482824d14a0bb5d24a0af2ca479a167267fff5f",
+   "bytes": 652197,
+   "canonical": true,
+   "size": "737x400"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P05_05.png",
+   "asset_id": "MANGA-P05_05",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "9f39e4535813c764a8786eb9060c93c6c3bc290a59af740d86bf4967c3355f47",
+   "bytes": 285543,
+   "canonical": true,
+   "size": "358x400"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P05_06.png",
+   "asset_id": "MANGA-P05_06",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "e6f1c3f24ab058bcd8b7fca1f3790241729cdc4660dcd10c1d40052f1b005005",
+   "bytes": 734994,
+   "canonical": true,
+   "size": "1024x323"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P05_07.png",
+   "asset_id": "MANGA-P05_07",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "73e845e15caabc79f25eaed3e30df38776d4ec62362775bfe7a61462207f533d",
+   "bytes": 743338,
+   "canonical": true,
+   "size": "1024x322"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P05_08.png",
+   "asset_id": "MANGA-P05_08",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "b77926e4eff41db42995d8b75070d5ffc08c05de38eb1abbf7b60746cc05e4e2",
+   "bytes": 210266,
+   "canonical": true,
+   "size": "297x323"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P05_09.png",
+   "asset_id": "MANGA-P05_09",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "18efb3b6116e4547b017a218a52865525989dc38761b016b4c7f69eacd586837",
+   "bytes": 130963,
+   "canonical": true,
+   "size": "184x323"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P05_10.png",
+   "asset_id": "MANGA-P05_10",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "64f84fc7b103eb6b007edcc9aa519682120465ee005a5703a987c2afeb0d617d",
+   "bytes": 537325,
+   "canonical": true,
+   "size": "625x353"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P06_01.png",
+   "asset_id": "MANGA-P06_01",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "48b93b0fd6da02616a929cec62b1d3c89bc59aeca4911933d38f8b4ac64508af",
+   "bytes": 690504,
+   "canonical": true,
+   "size": "1024x307"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P06_02.png",
+   "asset_id": "MANGA-P06_02",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "7f166c256f9268dcb097b42325231dbe7e8e85a687b46f45d83f92a09558902e",
+   "bytes": 149331,
+   "canonical": true,
+   "size": "256x277"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P06_03.png",
+   "asset_id": "MANGA-P06_03",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "6b8ddc1dafe4e0a9e52ffe62ef45adbf8dc0d9c5bc84fa5f93ca64d105b1f5a6",
+   "bytes": 178066,
+   "canonical": true,
+   "size": "307x277"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P06_04.png",
+   "asset_id": "MANGA-P06_04",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "4059bb95b8f87ce4a8b1636af3a6f3934f2f294f9b67a6cb78339a81583891bf",
+   "bytes": 184482,
+   "canonical": true,
+   "size": "297x277"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P06_05.png",
+   "asset_id": "MANGA-P06_05",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "57924d50f0a3d8689cb8fd815f388cdbce470cd0947046b6fa47f26b0c217a54",
+   "bytes": 187421,
+   "canonical": true,
+   "size": "297x277"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P06_06.png",
+   "asset_id": "MANGA-P06_06",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "3506a24a8ac544f7371eaa7d04980eb62ac9edc1c78d27af740a38bf6a7f6015",
+   "bytes": 716694,
+   "canonical": true,
+   "size": "1024x307"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P06_07.png",
+   "asset_id": "MANGA-P06_07",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "6c1a3088a26e3e713014dd015d48517577d0933a3fc8b47ef6edb8b12f9655c4",
+   "bytes": 218921,
+   "canonical": true,
+   "size": "614x169"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P06_08.png",
+   "asset_id": "MANGA-P06_08",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "609d03d432754c22c53f7faaf04c3319fc50d161b7fb6b28b5fc3b84277aec15",
+   "bytes": 68438,
+   "canonical": true,
+   "size": "194x169"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P06_09.png",
+   "asset_id": "MANGA-P06_09",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "384d2813de6be1c7813438cfb71223732a3d1639e6a8eb0516de616e66bc05d8",
+   "bytes": 93291,
+   "canonical": true,
+   "size": "276x169"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P06_10.png",
+   "asset_id": "MANGA-P06_10",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "2ce1288fefc2fb75870f33d3fecd9b43b552297077af961e42fd53f3a47eaa58",
+   "bytes": 174673,
+   "canonical": true,
+   "size": "502x184"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P06_11.png",
+   "asset_id": "MANGA-P06_11",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "6a720b0d40edd6ea89d0a3235d6b3bbf48c6a86f7fc449efea00613cc4584a8a",
+   "bytes": 97994,
+   "canonical": true,
+   "size": "481x107"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P06_12.png",
+   "asset_id": "MANGA-P06_12",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "cb857a248fac824bcbb224a7491d22ea82ce5674fc9cb608df7f19e66f9d63d7",
+   "bytes": 372245,
+   "canonical": true,
+   "size": "584x276"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P06_13.png",
+   "asset_id": "MANGA-P06_13",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "a71bb7aab2f2e7a4df891597ed4cc75f4a33e29ed461630b6e907cc942cd36e0",
+   "bytes": 683540,
+   "canonical": true,
+   "size": "1024x307"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P07_01.png",
+   "asset_id": "MANGA-P07_01",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "5d73a3b3efede74c15d663405fde9c91daf3c55f4278a9aefe41a0e4ace861f8",
+   "bytes": 223837,
+   "canonical": true,
+   "size": "647x197"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P07_02.png",
+   "asset_id": "MANGA-P07_02",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "54f70e3ce4bcfb551cc0467f9a46a4e73b4e8cdea5f60409fe846f3b28176ac0",
+   "bytes": 249396,
+   "canonical": true,
+   "size": "599x197"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P07_03.png",
+   "asset_id": "MANGA-P07_03",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "733d12b14770555c54902567c5360f24fc93f9b4a3149c9a367d3ac42dd9b5e5",
+   "bytes": 1624546,
+   "canonical": true,
+   "size": "1199x761"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P07_04.png",
+   "asset_id": "MANGA-P07_04",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "35cb785ddf8382ac517169fcda12d4aea92aadee2eec68a5d717b197848916ae",
+   "bytes": 490961,
+   "canonical": true,
+   "size": "647x380"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P07_05.png",
+   "asset_id": "MANGA-P07_05",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "0df41c4a45db6045d27b58fa977c71a98434f12dffc086c1ab89420a22d80070",
+   "bytes": 479334,
+   "canonical": true,
+   "size": "623x380"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P08_01.png",
+   "asset_id": "MANGA-P08_01",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "4edb59ad31f51a6eeac0dc325630bdf05fcc04ebb2153c6e81d8528ea154bde5",
+   "bytes": 692347,
+   "canonical": true,
+   "size": "1024x323"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P08_02.png",
+   "asset_id": "MANGA-P08_02",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "66cbd4746bee585c1a1b3170f446ba8901945755b378579442da2d08aab8a1f5",
+   "bytes": 469524,
+   "canonical": true,
+   "size": "1024x246"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P08_03.png",
+   "asset_id": "MANGA-P08_03",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "41d7f8a6d5c611a1df8c7b440f945887f1964a9cfbffef38d4019e25e9ae6f49",
+   "bytes": 436176,
+   "canonical": true,
+   "size": "1024x230"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P08_04.png",
+   "asset_id": "MANGA-P08_04",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "58db36142e7382eb41754698872bcc3a57cf625461c444ac582e54b5fba4fe5d",
+   "bytes": 261626,
+   "canonical": true,
+   "size": "512x261"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P08_05.png",
+   "asset_id": "MANGA-P08_05",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "b68df61f5f52f893b5aec6565484bcd866dfbbde1399122f0fafe8dd79530160",
+   "bytes": 279633,
+   "canonical": true,
+   "size": "553x261"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P08_06.png",
+   "asset_id": "MANGA-P08_06",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "a714f5bfe0d9ddfdc85ca1c53d77be56b87e20ea673b4805f97bc643e65a5e78",
+   "bytes": 443747,
+   "canonical": true,
+   "size": "1024x215"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P08_07.png",
+   "asset_id": "MANGA-P08_07",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "75b18aafd3bc8688488ae592894be4c74f96826ca3cb7632d1957cad08501e69",
+   "bytes": 136926,
+   "canonical": true,
+   "size": "410x169"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P08_08.png",
+   "asset_id": "MANGA-P08_08",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "55bcdaec1d36e9a8a86a4d516e4db8ec6638b89bf0c41313272666b17a9fa0ee",
+   "bytes": 104304,
+   "canonical": true,
+   "size": "317x169"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P08_09.png",
+   "asset_id": "MANGA-P08_09",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "7667f5d2d2862da1ee0a4211116de15b3d89ab47a835657e097afd2231fa75ff",
+   "bytes": 132155,
+   "canonical": true,
+   "size": "379x169"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P08_10.png",
+   "asset_id": "MANGA-P08_10",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "c52865f0065f02a316b1ac8020352659ce5026b8f5edb7b49e574dace49d18fb",
+   "bytes": 441813,
+   "canonical": true,
+   "size": "1024x200"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P09_01.png",
+   "asset_id": "MANGA-P09_01",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "5c3b11b0d1c13b2c83ba95103cd8d00fa65105468ae810bbe39477db216092ca",
+   "bytes": 455523,
+   "canonical": true,
+   "size": "532x369"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P09_02.png",
+   "asset_id": "MANGA-P09_02",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "791392172d7119209cd68ca6f7b6b7eb12e84c8c59619eec89e19160a07847f6",
+   "bytes": 452607,
+   "canonical": true,
+   "size": "543x369"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P09_03.png",
+   "asset_id": "MANGA-P09_03",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "b3b197ab8fbc04d55e723903199b519980f5b6588981ea68a63d2b8e64162d61",
+   "bytes": 865348,
+   "canonical": true,
+   "size": "1024x369"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P09_04.png",
+   "asset_id": "MANGA-P09_04",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "5eea3dbc3e937b0b225aedc3345abeb9314fe716279a5089a1ed4b2e4ec0a811",
+   "bytes": 676359,
+   "canonical": true,
+   "size": "1024x292"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P09_05.png",
+   "asset_id": "MANGA-P09_05",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "b75733a38256e12737fcda1ed4d673a4a071f12d113a11e68252b57567dd7ede",
+   "bytes": 125636,
+   "canonical": true,
+   "size": "358x153"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P09_06.png",
+   "asset_id": "MANGA-P09_06",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "24cdd384b3eba114a2d2ca13b6106d06f3641222c7a0b50439b43d2f1a670d3d",
+   "bytes": 89562,
+   "canonical": true,
+   "size": "368x153"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P09_07.png",
+   "asset_id": "MANGA-P09_07",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "fae1b3a7b186c655a6b4c20e5ff2a99ee56bb671a5f2fb17b26a789a5d5a7e8e",
+   "bytes": 122299,
+   "canonical": true,
+   "size": "358x153"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P09_08.png",
+   "asset_id": "MANGA-P09_08",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "4b211d0cddcad5e3b151edd6c1c3a60d10c674ea4bdc33dc283841158e898960",
+   "bytes": 850595,
+   "canonical": true,
+   "size": "1024x430"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P10_01.png",
+   "asset_id": "MANGA-P10_01",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "b37e5e4161dedf882fb3cafca1c4c77d18a07e99ec3603a40e56216c507b4af9",
+   "bytes": 361639,
+   "canonical": true,
+   "size": "563x399"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P10_02.png",
+   "asset_id": "MANGA-P10_02",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "f9a34f4bbfa380b2888c6a7b913c474ba448f7d4f5307344fc1997126d206d16",
+   "bytes": 321375,
+   "canonical": true,
+   "size": "522x399"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P10_03.png",
+   "asset_id": "MANGA-P10_03",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "e9cf0c028770a8bf8efa5b05a9f54c6b2e1b68f4add95d24fadf292f63ab8f47",
+   "bytes": 190493,
+   "canonical": true,
+   "size": "471x292"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P10_04.png",
+   "asset_id": "MANGA-P10_04",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "503adfd4fc3bd5d24d703aad9837784d2d14dee0adc534cc7532cd075d15eac1",
+   "bytes": 258335,
+   "canonical": true,
+   "size": "604x292"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P10_05.png",
+   "asset_id": "MANGA-P10_05",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "c8eda06f0f84a5fac294ecd00dce1fe0f615c1f8c8523d5e82a1a0001f80c2a9",
+   "bytes": 190082,
+   "canonical": true,
+   "size": "451x308"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P10_06.png",
+   "asset_id": "MANGA-P10_06",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "ab206c3dff7256de72961392c48c8e67870835923826057d8716dd35d8711f92",
+   "bytes": 276606,
+   "canonical": true,
+   "size": "614x308"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P10_07.png",
+   "asset_id": "MANGA-P10_07",
+   "type": "manga panel",
+   "status": "storyboard",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "Part of the director's storyboard; not approved one by one in the registry",
+   "sha256": "d0f5b17c881fe1ebf05b704ebbe0c811713da5105812adc921c113bf59a0e50b",
+   "bytes": 170713,
+   "canonical": true,
+   "size": "461x261"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P10_08.png",
+   "asset_id": "MANGA-P10_08",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "f056e995d63072a55424c9e7c5e43e116e79602402826639658a8f21bdf59652",
+   "bytes": 217667,
+   "canonical": true,
+   "size": "614x261"
+  },
+  {
+   "file": "06_manga_storyboard/panels/P10_09.png",
+   "asset_id": "MANGA-P10_09",
+   "type": "manga panel",
+   "status": "approved",
+   "use": "composition only; contains lettering, some console logos and pom-poms that the film does not use",
+   "note": "",
+   "sha256": "c6fa6d9bdf8d00c968a61722bc700f5a2eb95b3fb753342c63a4f8d88ac0fb0c",
+   "bytes": 525011,
+   "canonical": true,
+   "size": "1024x338"
+  },
+  {
+   "file": "07_keyframes/KF-16.png",
+   "asset_id": "GEN-KF-16-003-keyframe",
+   "type": "keyframe",
+   "status": "approved",
+   "use": "fighters at opening distance on the intact roof",
+   "note": "9:16",
+   "sha256": "b6e46542bb6dfd0dda67e770709976484d635f93d6246e5ffd89120fa6b827c5",
+   "bytes": 3632469,
+   "canonical": true,
+   "size": "1152x2048"
+  },
+  {
+   "file": "07_keyframes/KF-20.png",
+   "asset_id": "GEN-KF-20-004-keyframe",
+   "type": "keyframe",
+   "status": "approved",
+   "use": "STYLE benchmark for combat only: its palm strike is not in the 123 s film",
+   "note": "9:16",
+   "sha256": "a4df72966a34f3fd95d572570ffae22c29a14d689e1671ce58480dbfaa790edd",
+   "bytes": 3761550,
+   "canonical": true,
+   "size": "1152x2048"
+  },
+  {
+   "file": "07_keyframes/P38-F484-V3.png",
+   "asset_id": "GEN-P38-F484-V3",
+   "type": "keyframe",
+   "status": "approved",
+   "use": "shot P38-19, frame 484, guard",
+   "note": "16:9",
+   "sha256": "f983446bc5c119c54ff90a95e39f22415468edb0bd7d4a00bdb27ca363c54149",
+   "bytes": 2347926,
+   "canonical": true,
+   "size": "1671x941"
+  },
+  {
+   "file": "07_keyframes/P38-F494.png",
+   "asset_id": "GEN-P38-F494-APPROVED",
+   "type": "keyframe",
+   "status": "approved",
+   "use": "shot P38-19, frame 494, second block",
+   "note": "16:9",
+   "sha256": "cbfd8388926658c68b81b358da1ec5993434ec76ba878bf5a7cda02e6842d0f3",
+   "bytes": 2530605,
+   "canonical": true,
+   "size": "1672x941"
+  },
+  {
+   "file": "07_keyframes/P38-F503-V3.png",
+   "asset_id": "GEN-P38-F503-V3",
+   "type": "keyframe",
+   "status": "approved",
+   "use": "shot P38-19, frame 503, guard forced open",
+   "note": "16:9",
+   "sha256": "6d85c2d53d3f73a4d8db77439d53c1bf85d16310484931e3dfce2cea9123f9ae",
+   "bytes": 2353580,
+   "canonical": true,
+   "size": "1672x941"
+  },
+  {
+   "file": "07_keyframes/P38-F522-V3.png",
+   "asset_id": "GEN-P38-F522-V3",
+   "type": "keyframe",
+   "status": "approved",
+   "use": "shot P38-22, frame 522, punch starts",
+   "note": "16:9",
+   "sha256": "c706386c780521f040f97e35d357036bd94ef1f7f4c7ce507bb35794638fa8f3",
+   "bytes": 2181981,
+   "canonical": true,
+   "size": "1671x941"
+  },
+  {
+   "file": "07_keyframes/P38-F525.png",
+   "asset_id": "GEN-P38-F525-APPROVED",
+   "type": "keyframe",
+   "status": "approved",
+   "use": "shot P38-22, frame 525, contact",
+   "note": "16:9",
+   "sha256": "8e1e9786ea29657d8599d6eb26a57ec3a97e966a7f5fdf69033acc71b514d8af",
+   "bytes": 2352785,
+   "canonical": true,
+   "size": "1672x941"
+  },
+  {
+   "file": "08_P38_motion_9x16/P38_batch1_frames_000-265.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "approved choreography",
+   "use": "motion-transfer batch 1: P38 frames 0-265, 266 frames",
+   "note": "",
+   "sha256": "95aa518aae49ea096e32e72e556cfdeba8e1648273f0639f86e1ff729e894e20",
+   "bytes": 12026924,
+   "canonical": true
+  },
+  {
+   "file": "08_P38_motion_9x16/P38_batch2_frames_266-483.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "approved choreography",
+   "use": "motion-transfer batch 2: P38 frames 266-483, 218 frames",
+   "note": "",
+   "sha256": "62a02a919ff61491c97b61e680141315f7bef7150e747ef9262a8a9d679cd29f",
+   "bytes": 10181753,
+   "canonical": true
+  },
+  {
+   "file": "08_P38_motion_9x16/P38_batch3_frames_484-663.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "approved choreography",
+   "use": "motion-transfer batch 3: P38 frames 484-663, 180 frames",
+   "note": "",
+   "sha256": "61e303165bc30506fc132e4c2cf79120055bc737c23774a7650b27177896ba0e",
+   "bytes": 12542901,
+   "canonical": true
+  },
+  {
+   "file": "08_P38_motion_9x16/P38_full_frames_000-663.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "approved choreography",
+   "use": "shots P38-01 to P38-32, 664 frames, 24 fps",
+   "note": "Vertical re-render of the locked motion, frame for frame; no labels",
+   "sha256": "c413f626c830fc3bfb61667d486bac804bd2f8a11906b7e7b8ec8e2dfd4421e9",
+   "bytes": 34811497,
+   "canonical": true
+  },
+  {
+   "file": "08_P38_motion_9x16/original_16x9/P38-Clean_16x9.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "approved choreography",
+   "use": "the untouched widescreen master of the same 664 frames",
+   "note": "",
+   "sha256": "7538faf47a29c8a23d0f4e6d6987283717e604f8e4c628c4b02afd9c136901ea",
+   "bytes": 21533825,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/0_roof_other/shot_13_part1_film_650-678.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "shot 13, film frames 650-678",
+   "note": "Hit pauses are included as repeated frames, as timed in the film",
+   "sha256": "92ac5132125985f78a6d0f34cb980c0631f3ad24cb5b6528d505e308f4a6e829",
+   "bytes": 3682324,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/0_roof_other/shot_14_part1_film_679-711.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "shot 14, film frames 679-711",
+   "note": "Hit pauses are included as repeated frames, as timed in the film",
+   "sha256": "f7b6f8425730bb3f5f40bb51f4a2f79171dca1feb99236163dddeb8987e2ca47",
+   "bytes": 3679192,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/0_roof_other/shot_28_part1_film_1447-1477.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "shot 28, film frames 1447-1477",
+   "note": "Hit pauses are included as repeated frames, as timed in the film",
+   "sha256": "a84a97703631b5ab90925bafbd9dcf3a5b5cf69930153660ec2c3ba64a8f8878",
+   "bytes": 4843309,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/1_fall/fall_complete_shots_30-33.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "shots 30 to 33 in one piece, film timing and cameras",
+   "note": "",
+   "sha256": "57eaa4c7ae0db5b252a52d9dd07f6545dadb851f4fef22ac8932a6a6f5e409fa",
+   "bytes": 9509048,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/1_fall/shot_30_part1_film_1647-1663.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "shot 30, film frames 1647-1663",
+   "note": "Hit pauses are included as repeated frames, as timed in the film",
+   "sha256": "2e5f2057ae7de263983e66264c3efb6208fc95b74694933759dc1fda06ab4bbe",
+   "bytes": 1080970,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/1_fall/shot_31_part1_film_1664-1675.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "shot 31, film frames 1664-1675",
+   "note": "Hit pauses are included as repeated frames, as timed in the film",
+   "sha256": "459394ca3d8272da47190c5d0fac930829fb97c90602ece15810d2e1378b038e",
+   "bytes": 437793,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/1_fall/shot_31_part2_film_1676-1715.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "shot 31, film frames 1676-1715",
+   "note": "Hit pauses are included as repeated frames, as timed in the film",
+   "sha256": "f137f89cf698d23daea2b968454e6db117394d35033130057c9b220dadb63b7c",
+   "bytes": 3662797,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/1_fall/shot_32_part1_film_1716-1752.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "shot 32, film frames 1716-1752",
+   "note": "Hit pauses are included as repeated frames, as timed in the film",
+   "sha256": "37af20c6f2f073f736cc5ce3ac1bae700bf2293b957cc1efa78337f0652d4854",
+   "bytes": 3729873,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/1_fall/shot_33_part1_film_1753-1767.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "shot 33, film frames 1753-1767",
+   "note": "Hit pauses are included as repeated frames, as timed in the film",
+   "sha256": "96c38c1b122f401d590622586cd81924994bdc974afba8eb501cd69186c9c000",
+   "bytes": 501329,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/2_street/shot_34_part1_film_1768-1861.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "shot 34, film frames 1768-1861",
+   "note": "Hit pauses are included as repeated frames, as timed in the film",
+   "sha256": "c33173e19567de824fc24c54d48d8bb008353b645ef8caffdc1283f9ad446228",
+   "bytes": 9991982,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/2_street/shot_34_part2_film_1862-1884.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "shot 34, film frames 1862-1884",
+   "note": "Hit pauses are included as repeated frames, as timed in the film",
+   "sha256": "7d5f066b2ae1ad26af32b6c687547c6a9bb171ec1fdfb657c44c8f6f37ba42de",
+   "bytes": 1767292,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/2_street/shot_34_part5_film_1919-1945.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "shot 34, film frames 1919-1945",
+   "note": "Hit pauses are included as repeated frames, as timed in the film",
+   "sha256": "5ce57aa455448734b338235b026227f9b87ba89f0bead3c110ba6597bd070877",
+   "bytes": 1658721,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/2_street/shot_35_part1_film_1946-1964.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "shot 35, film frames 1946-1964",
+   "note": "Hit pauses are included as repeated frames, as timed in the film",
+   "sha256": "fa610e5854d847c78e312e62510818fe797fc711f44aa8276f8070e8c5dfbf4b",
+   "bytes": 1323982,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/2_street/shot_37_part1_film_1994-2027.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "shot 37, film frames 1994-2027",
+   "note": "Hit pauses are included as repeated frames, as timed in the film",
+   "sha256": "8b328f7877834722685bdde4f722cd894069dcd04006b48b33d8b2f1abd10353",
+   "bytes": 4259717,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/full_body/fall_full_body.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "breach to landing, one wide camera, both bodies whole, film speed without hit pauses",
+   "note": "",
+   "sha256": "4c26b2939a247fc2479f627fb8d4eee7efbda2643d80220cdc181c301c20b93b",
+   "bytes": 8234400,
+   "canonical": true
+  },
+  {
+   "file": "09_fall_and_street_motion/full_body/street_fight_full_body.mp4",
+   "asset_id": "",
+   "type": "motion reference",
+   "status": "in the structural master",
+   "use": "street exchange and last punch, one wide camera, film speed without hit pauses",
+   "note": "",
+   "sha256": "22a12c81f529bbf9d5772acaa625290dbe4341417d3f866c3f45a05f244f7dfd",
+   "bytes": 13123373,
+   "canonical": true
+  },
+  {
+   "file": "10_approved_clips/P38-S22A_belly_punch.mp4",
+   "asset_id": "",
+   "type": "animation clip",
+   "status": "approved as motion test",
+   "use": "shot P38-22, frames 522-526 = clip frames 0, 30, 48, 54, 72",
+   "note": "Kling 4.5, 848x480, 73 frames. The only approved clip; not final footage. P38 frames 527-529 are still to be animated",
+   "sha256": "dbde28bd60568ce0dd75f79c72c9848a013eb0c68da1caa0100a4b883335c4a4",
+   "bytes": 1225763,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/dialogue/L01_Hero.flac",
+   "asset_id": "",
+   "type": "dialogue",
+   "status": "approved",
+   "use": "Jubz: 작년에 플스 파이브 달라고 했잖아요! 근데 안 주셨잖아요!",
+   "note": "",
+   "sha256": "04b3f600c5f3826605b2974e585e5a8d2acfa40fc24b222d3ccdac4b590d683b",
+   "bytes": 168721,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/dialogue/L02_Santa.flac",
+   "asset_id": "",
+   "type": "dialogue",
+   "status": "approved",
+   "use": "Santa: 넌 이제 필요 없잖니. 다 큰 어른이잖아. 이건 티미 거란다.",
+   "note": "",
+   "sha256": "77551f475341bdd7cd88fcf7e753d22c1ebb01e028797abf6da1936e1c273480",
+   "bytes": 226966,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/dialogue/L03_Hero.flac",
+   "asset_id": "",
+   "type": "dialogue",
+   "status": "approved",
+   "use": "Jubz: 그게 무슨 소리예요?! 지티에이 식스 해야 된단 말이에요! 위쳐 포도 곧 나온다고요!",
+   "note": "",
+   "sha256": "2d74a52b77ada24c813254bf6941fda9a4e544499ddca54986d1da59f21f7291",
+   "bytes": 262480,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/dialogue/L04_Hero.flac",
+   "asset_id": "",
+   "type": "dialogue",
+   "status": "approved",
+   "use": "Jubz: 믿었단 말이에요!",
+   "note": "",
+   "sha256": "07366c411f92d3459345f349c47d19fab17c898a55e01603175f726aefbbe7e4",
+   "bytes": 83545,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/dialogue/L05_Hero.flac",
+   "asset_id": "",
+   "type": "dialogue",
+   "status": "approved",
+   "use": "Jubz: 나... 그 플스 파이브 꼭 필요하다고요!",
+   "note": "",
+   "sha256": "60a3d0f7ab17c609a8968923da01f6dcd5f33d1ccd2b76dff70e47a042d4e787",
+   "bytes": 171355,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/dialogue/L06_Santa.flac",
+   "asset_id": "",
+   "type": "dialogue",
+   "status": "approved",
+   "use": "Santa: 이 막걸리... 참 맛있구나.",
+   "note": "",
+   "sha256": "6e36c4006014ec4f3bc5f50cf480a9791c8d85728c33234de21351ad53fb3fc1",
+   "bytes": 121035,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/dialogue/L07_Santa.flac",
+   "asset_id": "",
+   "type": "dialogue",
+   "status": "approved",
+   "use": "Santa: 싸움도 잘하고 막걸리 맛도 아는구먼.",
+   "note": "",
+   "sha256": "41f7616571ee6930eade191437b3d4586b4c8077b5e8cd4b6a9e8d245e4de3bc",
+   "bytes": 156119,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/dialogue/L08_Hero.flac",
+   "asset_id": "",
+   "type": "dialogue",
+   "status": "approved",
+   "use": "Jubz: 근데... 티미는 몇 살이에요?",
+   "note": "",
+   "sha256": "7ad4fd04b24f33e116bce16bf15280067788b006fa90e267b20318f2bf913ee6",
+   "bytes": 122562,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/dialogue/L09_Santa.flac",
+   "asset_id": "",
+   "type": "dialogue",
+   "status": "approved",
+   "use": "Santa: 일곱 살이란다. 작년부터 기다렸지.",
+   "note": "",
+   "sha256": "89bce71f905ecae30e6d4337ed76e96e9eba2bff3f384eab454194e6d566726b",
+   "bytes": 167456,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/dialogue/L10_Hero.flac",
+   "asset_id": "",
+   "type": "dialogue",
+   "status": "approved",
+   "use": "Jubz: 하... 알겠어요. 이번엔 티미한테 주세요.",
+   "note": "",
+   "sha256": "e66493232451bc6fba4b70d92499e0cd3ecb4be9b8ef6dad2012ca5c28d3123d",
+   "bytes": 190405,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/dialogue/L11_Santa.flac",
+   "asset_id": "",
+   "type": "dialogue",
+   "status": "approved",
+   "use": "Santa: 허허허! 그럼 내년엔 네 것도 꼭 챙겨 주마.",
+   "note": "",
+   "sha256": "bd55240ff81094e1e40c4d2d0b9cdfbb27b093b1f295c000930a85e8e1e7d965",
+   "bytes": 190694,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/dialogue/L12_Hero.flac",
+   "asset_id": "",
+   "type": "dialogue",
+   "status": "approved",
+   "use": "Jubz: 약속하셨어요. 내년에도 안 주시면... 아시죠?",
+   "note": "",
+   "sha256": "7d231bf752762a9a8108f52a9db3ced8a6c8c2ec6d12425bbc0867a4861eccc2",
+   "bytes": 166231,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/dialogue/L13_Hero.flac",
+   "asset_id": "",
+   "type": "dialogue",
+   "status": "approved",
+   "use": "Jubz: 메리 크리스마스!",
+   "note": "",
+   "sha256": "6805a9e21809c0acd9ffe1924c1e109dfc5e9e2a354fca45df9ca934e471c0f7",
+   "bytes": 82573,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/dialogue/L13_Santa.flac",
+   "asset_id": "",
+   "type": "dialogue",
+   "status": "approved",
+   "use": "Santa: 메리 크리스마스!",
+   "note": "",
+   "sha256": "e4fa145bfa963537bd8782a2cbc0b4956235f061fefe6e3fa257aaf3e020cdec",
+   "bytes": 93013,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/film_tracks/ambience.wav",
+   "asset_id": "",
+   "type": "sound track",
+   "status": "working mix",
+   "use": "wind, aligned to frame 0 of rough_cut_2",
+   "note": "Effects are temporary, made on the production PC; there is no music",
+   "sha256": "8b839658254cf6948b72f4bceb38bc463e44a42954182709ba0a5ce3052a1717",
+   "bytes": 23640044,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/film_tracks/dialogue.wav",
+   "asset_id": "",
+   "type": "sound track",
+   "status": "working mix",
+   "use": "all voices, aligned to frame 0 of rough_cut_2",
+   "note": "Effects are temporary, made on the production PC; there is no music",
+   "sha256": "83e34353b1cb7904a60c42d024f0389521728b375e12d86a717d74eafa7b0251",
+   "bytes": 23640044,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/film_tracks/effects.wav",
+   "asset_id": "",
+   "type": "sound track",
+   "status": "working mix",
+   "use": "effects, steps, breath, aligned to frame 0 of rough_cut_2",
+   "note": "Effects are temporary, made on the production PC; there is no music",
+   "sha256": "a7e5ac1fb37e7cf7e5c61af2b707125718835864cc751031e1ae9f2af18c3c64",
+   "bytes": 23640044,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/film_tracks/mix.wav",
+   "asset_id": "",
+   "type": "sound track",
+   "status": "working mix",
+   "use": "the three tracks together, as in rough_cut_2",
+   "note": "",
+   "sha256": "1597be610ba654320e6f84977dde5675f0b6f8418e32c6c37175c36f4397951f",
+   "bytes": 23640044,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/bell.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "bell",
+   "note": "",
+   "sha256": "10c3afcbd1521746dfdd3f4d736f5c5160997ae7a6e5a9fd6f247c7110017b6f",
+   "bytes": 384044,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/boom.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "boom",
+   "note": "",
+   "sha256": "bb4e6e39791c4c70cc4ebfc9a373f630ea0beedf8c0230dea7a90fc134dacef0",
+   "bytes": 422444,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/bowl.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "bowl",
+   "note": "",
+   "sha256": "37c06527528ca05e3ea198c28994178f424af36791557629ae34e728ea306604",
+   "bytes": 192472,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/brass.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "brass",
+   "note": "",
+   "sha256": "bd4924fc183043d5bb285aa8124473a1f8c8c13e2cb779e4f1d4d4072c4b61d4",
+   "bytes": 211244,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/clink.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "clink",
+   "note": "",
+   "sha256": "6ab8a7e2ca9c096f9f182fab345b078fd16410a341d9a111d1185ec5acb13d17",
+   "bytes": 307244,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/cloth.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "cloth",
+   "note": "",
+   "sha256": "fd595107506069830a4899d6dfac2f4f1988d647e87408896d508f59c0b4869f",
+   "bytes": 46124,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/crack.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "crack",
+   "note": "",
+   "sha256": "5edb697df148c4f09fd3bbfafc850bbcc95ad3c8c4e064f4d2b82575731099b0",
+   "bytes": 103724,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/debris.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "debris",
+   "note": "",
+   "sha256": "f81e9135d7a40154f5faaa174e14a585c7aa3e62f7ea12c2368df143c3437fae",
+   "bytes": 242848,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/heart.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "heart",
+   "note": "",
+   "sha256": "999d1c8652742e147880968af91cba87d310cc4b382e923553534c92f4e2bef0",
+   "bytes": 88364,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/heavy.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "heavy",
+   "note": "",
+   "sha256": "cbe0ac955afbbf3cc78fe723dca61024c2b8cfd8ac844238bdc20eaa1898b73c",
+   "bytes": 96044,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/in.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "in",
+   "note": "",
+   "sha256": "3703400351486464a2b7c63011efbbe56fc3cf8944499abd62bc27659ecbbd23",
+   "bytes": 96044,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/kettle.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "kettle",
+   "note": "",
+   "sha256": "9eccb83ac407e5ada93938e12d178bf7194a4ef69c3061b13e20fd380147e33a",
+   "bytes": 153644,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/near.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "near",
+   "note": "",
+   "sha256": "b61138ff1b61feffd5cc58fd87b03d28237edf6dc1d2ef92504fe7b5fb277f06",
+   "bytes": 38444,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/out.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "out",
+   "note": "",
+   "sha256": "82cca7a5137d8e70a39fde75efb6e36462100662388f3f69a59e510ef3103164",
+   "bytes": 153644,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/pat.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "pat",
+   "note": "",
+   "sha256": "251b0947f104abe7cbcc3231f584834b256df0e710b5eb874f25317fce7fc30a",
+   "bytes": 25004,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/pour.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "pour",
+   "note": "",
+   "sha256": "e56832e4d6803149d5286612b64447a04f7db69824400725e5e8145a3cf7a5b9",
+   "bytes": 96044,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/punch.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "punch",
+   "note": "",
+   "sha256": "a272c95e71c3356e850e09384a18d1eef368414c9e99e5062f263896e9587613",
+   "bytes": 96044,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/red.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "red",
+   "note": "",
+   "sha256": "e01dc170aa9d9551e5db6700c76c663e7184c8ead448ba070ee24d3f7a2459ea",
+   "bytes": 115244,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/rise.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "rise",
+   "note": "",
+   "sha256": "8c2437fbc3549b337ab77b16945f0109b97016b87934593102c2529f42742ba0",
+   "bytes": 172844,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/rumble.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "rumble",
+   "note": "",
+   "sha256": "4c68e563b91b31701d8beb1eade9e166398894af3a515ef3eab36d448e246795",
+   "bytes": 192044,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/snow.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "snow",
+   "note": "",
+   "sha256": "4aebe3fa63c5d8fe1b0491ee76e06a5a3f36dcd3aaa7335aea9ecee981485ded",
+   "bytes": 134444,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/spark.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "spark",
+   "note": "",
+   "sha256": "9b90ed09088e4f5c18d6a1a92db5bb0264e1b4dd141e37fae07a9d6dc5fe46d2",
+   "bytes": 96044,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/step.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "step",
+   "note": "",
+   "sha256": "259c22ff97148f149d569b2304b74ba754fdf837e9f240f629a452ab6430898a",
+   "bytes": 26924,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/stomp.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "stomp",
+   "note": "",
+   "sha256": "1a2595128113e8bd8da0b7cd82c9a878f2939b7f73d02365f4b6265211a34dac",
+   "bytes": 67244,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/swing.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "swing",
+   "note": "",
+   "sha256": "133fc3637635875562d231f0470e23ff0fc1d85a1b7fd2b7c5859f8c3a8861cb",
+   "bytes": 105644,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/single_effects/whoosh.wav",
+   "asset_id": "",
+   "type": "sound effect",
+   "status": "working effect",
+   "use": "whoosh",
+   "note": "",
+   "sha256": "eda6612b6c9eba99e28589f9cc15840e8c6ee234b6a6aafa062e41bf12f52b84",
+   "bytes": 61484,
+   "canonical": false
+  },
+  {
+   "file": "11_audio/subtitles/bilingual.ass",
+   "asset_id": "",
+   "type": "subtitles",
+   "status": "approved text and layout",
+   "use": "timed to rough_cut_2",
+   "note": "",
+   "sha256": "43a98ad15a0d2768bb49249236b5b2115b17d2f50e95a7854588461417dd54f1",
+   "bytes": 4127,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/subtitles/bilingual.srt",
+   "asset_id": "",
+   "type": "subtitles",
+   "status": "approved text and layout",
+   "use": "timed to rough_cut_2",
+   "note": "",
+   "sha256": "9533104964397ade50fcade5f9c65f29c0e7cac6eace2c651d16228273018f66",
+   "bytes": 2344,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/subtitles/en.ass",
+   "asset_id": "",
+   "type": "subtitles",
+   "status": "approved text and layout",
+   "use": "timed to rough_cut_2",
+   "note": "",
+   "sha256": "60f38429022b33d8898e7b5a6890b24355bb7868916569834e0be7746da7089d",
+   "bytes": 2802,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/subtitles/en.srt",
+   "asset_id": "",
+   "type": "subtitles",
+   "status": "approved text and layout",
+   "use": "timed to rough_cut_2",
+   "note": "",
+   "sha256": "da9520246496f2359b8595246bd0d9d3ad3e65d8a19d866910ff09f60d92d12c",
+   "bytes": 1602,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/subtitles/fonts/LICENSE-NotoSans.txt",
+   "asset_id": "",
+   "type": "font",
+   "status": "open licence",
+   "use": "used by the .ass files",
+   "note": "",
+   "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+   "bytes": 4396,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/subtitles/fonts/LICENSE-NotoSansKR.txt",
+   "asset_id": "",
+   "type": "font",
+   "status": "open licence",
+   "use": "used by the .ass files",
+   "note": "",
+   "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+   "bytes": 4301,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/subtitles/fonts/NotoSans-SemiBold.ttf",
+   "asset_id": "",
+   "type": "font",
+   "status": "open licence",
+   "use": "used by the .ass files",
+   "note": "",
+   "sha256": "a4e91fd530ac2b4ef5367240144ff37d7d65d66cf76f2e9a2187b93c676f92d0",
+   "bytes": 625052,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/subtitles/fonts/NotoSansKR-Medium.otf",
+   "asset_id": "",
+   "type": "font",
+   "status": "open licence",
+   "use": "used by the .ass files",
+   "note": "",
+   "sha256": "b46988ef13e8bac08f3933af686eaf770972994f9b6d335be0184d60169b5431",
+   "bytes": 4669816,
+   "canonical": true
+  },
+  {
+   "file": "11_audio/subtitles/ko.srt",
+   "asset_id": "",
+   "type": "subtitles",
+   "status": "approved text and layout",
+   "use": "timed to rough_cut_2",
+   "note": "",
+   "sha256": "d913ed3e8cb4a05a5001bdadb27c9263b6bd75aa7d82c9933abfec58d9a46c68",
+   "bytes": 1693,
+   "canonical": true
+  },
+  {
+   "file": "12_bibles/ANIME_ART_DIRECTION.md",
+   "asset_id": "",
+   "type": "bible",
+   "status": "in force",
+   "use": "read 12_bibles/READ_FIRST.md before it",
+   "note": "",
+   "sha256": "6b2356abb6e5b58313382691777407ccf1822636f24c5996b52d84e55b1f02e1",
+   "bytes": 4476,
+   "canonical": true
+  },
+  {
+   "file": "12_bibles/CONTINUITY_BIBLE.md",
+   "asset_id": "",
+   "type": "bible",
+   "status": "in force",
+   "use": "read 12_bibles/READ_FIRST.md before it",
+   "note": "",
+   "sha256": "1a8b6031bfad18054b8ca13800487d02e6ee39db73bd950e5bfca38ab1ebca2f",
+   "bytes": 3603,
+   "canonical": true
+  },
+  {
+   "file": "12_bibles/ENVIRONMENT_BIBLE.md",
+   "asset_id": "",
+   "type": "bible",
+   "status": "in force",
+   "use": "read 12_bibles/READ_FIRST.md before it",
+   "note": "",
+   "sha256": "6fcc321fcbc03f5996bed3e0b57df3cb7ec56dcf4e8ce82bb7277a812dab7929",
+   "bytes": 7729,
+   "canonical": true
+  },
+  {
+   "file": "12_bibles/PROP_BIBLE.md",
+   "asset_id": "",
+   "type": "bible",
+   "status": "in force",
+   "use": "read 12_bibles/READ_FIRST.md before it",
+   "note": "",
+   "sha256": "529ac498ad3620522d611415d49191e4a842ff304a2d6c2236d1a14606b0cd3b",
+   "bytes": 3757,
+   "canonical": true
+  },
+  {
+   "file": "12_bibles/READ_FIRST.md",
+   "asset_id": "",
+   "type": "bible",
+   "status": "production document",
+   "use": "what has changed since the bibles were written",
+   "note": "",
+   "sha256": "c15b415cee661b3ccef6af89cbb5ed3e68d19e186698ce79ed68a258cf0d36a7",
+   "bytes": 981,
+   "canonical": true
+  },
+  {
+   "file": "13_rough_cut/rough_cut_2.mp4",
+   "asset_id": "",
+   "type": "structural master",
+   "status": "structural master",
+   "use": "123.125 s, 2955 frames; pictures are placeholders with labels and subtitles",
+   "note": "",
+   "sha256": "e47634a34ce1f221d7ddfa23d4b5fb14e372cef8a7819adcb8bf264695d2e456",
+   "bytes": 46351914,
+   "canonical": true
+  },
+  {
+   "file": "README.md",
+   "asset_id": "",
+   "type": "guide",
+   "status": "production document",
+   "use": "start here",
+   "note": "",
+   "sha256": "c795ed68bbac3797a7ba88c0db28a7759875f0280e578527c8bbbf3147e0590f",
+   "bytes": 3770,
+   "canonical": true
+  }
+ ],
+ "excluded": [
+  {
+   "asset": "C01 edit 1-3 (Kling, old shots 17-23)",
+   "reason": "provisional, never finally approved; its choreography is replaced by P38"
+  },
+  {
+   "asset": "T01 (Kling)",
+   "reason": "rejected"
+  },
+  {
+   "asset": "T02, T03, T04 (Kling)",
+   "reason": "proofs of concept and quality benchmark; the director ruled them out as footage"
+  },
+  {
+   "asset": "P38-S19 (LTX Shot Edit)",
+   "reason": "rejected"
+  },
+  {
+   "asset": "P38 local stills (three)",
+   "reason": "rejected as artwork"
+  },
+  {
+   "asset": "First rough cut, 80 s",
+   "reason": "rejected"
+  },
+  {
+   "asset": "Batch 1 requests of the first cut",
+   "reason": "withdrawn"
+  },
+  {
+   "asset": "VOICE-OPENAI recordings; Callum and Bill takes; first L01",
+   "reason": "not the locked voices"
+  },
+  {
+   "asset": "SKETCH-sweep_jump",
+   "reason": "approved sketch, but for the choreography that P38 replaced"
+  },
+  {
+   "asset": "Personal reference photos",
+   "reason": "private; the approved sheets replace them"
+  },
+  {
+   "asset": "REF-C01-SCENE",
+   "reason": "approved input sheet of the retired clip C01; its parts are included one by one"
+  },
+  {
+   "asset": "REF-KF-28-INPUTS",
+   "reason": "approved input sheet of KF-28; its parts are included one by one"
+  },
+  {
+   "asset": "Master plan 1.3",
+   "reason": "not approved, superseded in structure by rough_cut_2"
+  },
+  {
+   "asset": "GEN-P38-F484-V2",
+   "reason": "superseded by V3"
+  },
+  {
+   "asset": "GEN-P38-F503-APPROVED",
+   "reason": "superseded by V3"
+  },
+  {
+   "asset": "GEN-P38-F503-V2",
+   "reason": "superseded by V3"
+  },
+  {
+   "asset": "GEN-P38-F522-V2",
+   "reason": "superseded by V3 (extra arm, wrong skyline)"
+  },
+  {
+   "asset": "IN-06_santa_sheet_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "IN-guide_S005",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "IN-outfit_views",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "IN-props_final",
+   "reason": "status: superseded"
+  },
+  {
+   "asset": "IN-props_plain",
+   "reason": "status: superseded"
+  },
+  {
+   "asset": "IN-props_v3",
+   "reason": "status: superseded"
+  },
+  {
+   "asset": "IN-rooftop_final",
+   "reason": "status: superseded"
+  },
+  {
+   "asset": "IN-rooftop_wide_final",
+   "reason": "status: superseded"
+  },
+  {
+   "asset": "IN-santa_poses_final",
+   "reason": "status: rejected"
+  },
+  {
+   "asset": "IN-santa_poses_plain",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "IN-santa_poses_v4",
+   "reason": "status: rejected"
+  },
+  {
+   "asset": "IN-size_lineup",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "IN-size_lineup_plain",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "IN-size_lineup_v4",
+   "reason": "status: rejected"
+  },
+  {
+   "asset": "IN-street_final",
+   "reason": "status: superseded"
+  },
+  {
+   "asset": "IN-style_a_night",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "IN-style_b_shadow",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "IN-you_face_rich",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-01_you_identity_test_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-02_you_face_gpt_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-02_you_face_nb3_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-03_you_restyle_flux31_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-03_you_restyle_qwen3_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-03_you_restyle_seedream55_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-04_you_style_a_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-04_you_style_b_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-05_you_sheet_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-06_santa_sheet_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-07_santa_fat_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-08_santa_expressions_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-08_santa_poses_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-08_you_expressions_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-08_you_poses_00001_",
+   "reason": "status: unreviewed"
+  },
+  {
+   "asset": "OUT-09_rooftop_00001_",
+   "reason": "status: superseded"
+  },
+  {
+   "asset": "OUT-11_props_00001_",
+   "reason": "status: superseded"
+  },
+  {
+   "asset": "OUT-11_rooftop_eye_level_00001_",
+   "reason": "status: superseded"
+  },
+  {
+   "asset": "OUT-11_street_00001_",
+   "reason": "status: superseded"
+  },
+  {
+   "asset": "OUT-17_frame2_last_drink_00001_",
+   "reason": "status: superseded"
+  },
+  {
+   "asset": "OUT-18_S005_keyframe_00001_",
+   "reason": "status: superseded"
+  },
+  {
+   "asset": "OUT-18_S022_keyframe_00001_",
+   "reason": "status: superseded"
+  },
+  {
+   "asset": "OUT-18_S054_keyframe_00001_",
+   "reason": "status: superseded"
+  },
+  {
+   "asset": "GEN-ENV-03-002-keyframe",
+   "reason": "status: rejected"
+  },
+  {
+   "asset": "GEN-ENV-04-002-keyframe",
+   "reason": "status: rejected"
+  },
+  {
+   "asset": "GEN-ENV-04-003-keyframe",
+   "reason": "status: reference_only"
+  },
+  {
+   "asset": "REF-ENV-04-ARCH",
+   "reason": "status: approval_candidate"
+  },
+  {
+   "asset": "REF-ENV-10-ARCH",
+   "reason": "status: approval_candidate"
+  },
+  {
+   "asset": "GEN-ENV-10-001-keyframe",
+   "reason": "status: reference_only"
+  },
+  {
+   "asset": "REF-ENV-03-ARCH",
+   "reason": "status: approval_candidate"
+  },
+  {
+   "asset": "REF-ENV-05-DMG",
+   "reason": "status: approval_candidate"
+  },
+  {
+   "asset": "REF-ENV-06-SEAT",
+   "reason": "status: approval_candidate"
+  },
+  {
+   "asset": "REF-ENV-07-ARCH",
+   "reason": "status: approval_candidate"
+  },
+  {
+   "asset": "REF-ENV-08-STREET",
+   "reason": "status: approval_candidate"
+  },
+  {
+   "asset": "REF-PROP-03",
+   "reason": "status: approval_candidate"
+  },
+  {
+   "asset": "GEN-KF-20-002-keyframe",
+   "reason": "status: reference_only"
+  },
+  {
+   "asset": "GEN-KF-16-002-keyframe",
+   "reason": "status: reference_only"
+  },
+  {
+   "asset": "REF-T02-SCENE",
+   "reason": "status: approval_candidate"
+  },
+  {
+   "asset": "REF-T04-SCENE",
+   "reason": "status: approval_candidate"
+  },
+  {
+   "asset": "FRAME-C01-232",
+   "reason": "status: approval_candidate"
+  },
+  {
+   "asset": "SKETCH-C02-moves",
+   "reason": "status: approval_candidate"
+  },
+  {
+   "asset": "REF-KF-36-INPUTS",
+   "reason": "status: approval_candidate"
+  },
+  {
+   "asset": "REF-C02-SCENE",
+   "reason": "status: approval_candidate"
+  }
+ ]
+}
